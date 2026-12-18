@@ -1,6 +1,6 @@
-# Vinicius Ribeiro
+# Vinicius
 
-I study Artificial Intelligence at UniAcademia in Juiz de Fora, and I'm in my 3rd semester. I build things to learn: web systems, chatbots, and Discord bots.
+I study Artificial Intelligence at UniAcademia-JF and I am in the 3rd period. I build things to learn: web systems, chatbots and Discord bots.
 
 The biggest project here is [vertice-barbershop](https://github.com/Vinicius-gcr/vertice-barbershop), a booking system for a barbershop built with Next.js and PostgreSQL. It runs at https://vertice-barbershop.vercel.app
 
@@ -18,3 +18,7 @@ The biggest project here is [vertice-barbershop](https://github.com/Vinicius-gcr
 ## Tools
 
 Python, TypeScript, Next.js, PostgreSQL. On the smaller projects I also use NLTK, GPT4All, discord.py and yt-dlp.
+
+## LinkedIn
+
+[Vinicius Ribeiro](https://www.linkedin.com/in/vinicius-ribeiro-78b4b038b/)
